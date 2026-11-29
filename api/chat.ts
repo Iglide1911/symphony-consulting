@@ -135,7 +135,6 @@ export default {
         body: JSON.stringify({
           model: process.env.RI_MODEL || DEFAULT_MODEL,
           max_tokens: 400,
-          temperature: 0.4,
           system: SYSTEM_PROMPT + `\n\nThe visitor is on the "${page}" page of the website.`,
           messages,
         }),
