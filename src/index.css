@@ -404,3 +404,12 @@ body{color:#F1F3F2;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:gr
 .spot .photo{min-height:0;aspect-ratio:4/5;max-height:520px}
 .spot-b{padding:34px 24px}
 }
+
+/* social icons */
+.foot-brand{display:flex;flex-direction:column;gap:18px}
+.socials{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.socials ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.socials-l{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.sx a.soc{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(241,243,242,.2);color:var(--tx);font-size:18px;text-decoration:none;transition:background .25s,color .25s,border-color .25s,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.sx a.soc:hover,.sx a.soc:focus-visible{background:var(--a);border-color:var(--a);color:#07090A;transform:translateY(-3px)}
+.spot-b .socials{margin-top:6px;padding-top:18px;border-top:1px solid var(--line)}
