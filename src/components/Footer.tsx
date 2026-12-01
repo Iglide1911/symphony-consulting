@@ -1,13 +1,17 @@
 import type { Page } from '../lib/router'
 import { EMAIL, PHONE_DISPLAY, PHONE_TEL, WEBSITE, WHATSAPP_NUMBER } from '../lib/contact'
 import { Brand } from './Nav'
+import { COMPANY_SOCIALS, SocialIcons } from './Social'
 
 export default function Footer({ page }: { page: Page }) {
   return (
     <footer className="foot">
       <div className="wrap">
         <div className="foot-top">
-          <Brand page={page} />
+          <div className="foot-brand">
+            <Brand page={page} />
+            <SocialIcons links={COMPANY_SOCIALS} owner="Symphony Consultancy" />
+          </div>
           <nav className="foot-links" aria-label="Contact">
             <a href={WEBSITE}>www.symphonyconsultancy.in</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>

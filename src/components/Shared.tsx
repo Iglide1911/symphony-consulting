@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import ridima from '../assets/ridima-jaiswal.jpg'
 import { whatsappLink } from '../lib/contact'
+import { RIDIMA_SOCIALS, SocialIcons } from './Social'
 import type { Page } from '../lib/router'
 import { Bag, Bolt, Building, Card, Chat, ChatPlain, Hanger, Info, Monitor, Plus, Store } from './Icons'
 
@@ -101,6 +102,7 @@ export function Leadership({ alt }: { alt?: boolean }) {
               to close that gap.”
               <cite>— Ridima Jaiswal</cite>
             </blockquote>
+            <SocialIcons links={RIDIMA_SOCIALS} owner="Ridima Jaiswal" label="Connect with Ridima" />
           </div>
         </article>
       </div>
